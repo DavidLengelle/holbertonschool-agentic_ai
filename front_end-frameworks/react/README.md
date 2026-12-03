@@ -26,7 +26,14 @@ react/
 ├── public/
 │   └── favicon.svg       # Browser tab icon
 ├── src/
-│   ├── App.jsx           # Main component
+│   ├── components/
+│   │   ├── cards/        # FeatureCard, InsightCard, StatCard
+│   │   ├── layout/       # Header, Footer
+│   │   ├── sections/     # Hero, About, Features, Insights, Contact
+│   │   └── ui/           # Brand, Button, SectionBadge, SectionTitle, SocialLink, BackgroundEffects
+│   ├── data/             # steps, features and insights content
+│   ├── services/         # insightsService: loads the insights asynchronously
+│   ├── App.jsx           # Main component, assembles the page
 │   ├── global.css        # Global styles, loads Tailwind
 │   └── main.jsx          # Entry point, renders App
 ├── eslint.config.js      # ESLint rules

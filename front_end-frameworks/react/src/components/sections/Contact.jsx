@@ -1,6 +1,9 @@
 import { useState } from "react";
 import { AtSign, FolderCode, Mail, Sparkles, User, Users } from "lucide-react";
-import Badge from "../components/Badge.jsx";
+import BackgroundEffects from "../ui/BackgroundEffects.jsx";
+import Button from "../ui/Button.jsx";
+import SectionBadge from "../ui/SectionBadge.jsx";
+import SectionTitle from "../ui/SectionTitle.jsx";
 
 const emptyForm = {
     name: "",
@@ -71,25 +74,19 @@ export default function Contact() {
 
     return (
         <section id="contact-section" className="relative py-24 flex flex-col items-center border-b border-slate-900 overflow-hidden">
-            <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(circle_at_15%_10%,rgba(168,85,247,0.35),transparent_32%),radial-gradient(circle_at_85%_60%,rgba(59,130,246,0.25),transparent_28%),linear-gradient(135deg,#1e1238_0%,#0f172a_45%,#020617_100%)]" />
-            <div className="absolute inset-0 pointer-events-none bg-[linear-gradient(to_right,rgba(148,163,184,0.12)_1px,transparent_1px),linear-gradient(to_bottom,rgba(148,163,184,0.12)_1px,transparent_1px)] bg-[size:72px_72px] opacity-30" />
-            <div className="absolute inset-x-0 bottom-0 h-48 pointer-events-none bg-linear-to-b from-transparent to-black" />
-            <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(circle_at_50%_40%,transparent_0%,rgba(2,6,23,0.45)_75%)]" />
+            <BackgroundEffects />
             <div className="relative w-full max-w-6xl mx-auto px-6 flex flex-col items-center gap-8 text-center">
-                <Badge>Start your AI journey</Badge>
-                <h2 className="max-w-4xl text-5xl md:text-7xl font-black tracking-tight leading-none">
+                <SectionBadge>Start your AI journey</SectionBadge>
+                <SectionTitle highlight="Agentic AI?" size="large">
                     Ready to Explore
-                    <span className="block text-violet-300">
-                        Agentic AI?
-                    </span>
-                </h2>
+                </SectionTitle>
                 <div className="mt-8 flex flex-col sm:flex-row items-center gap-4">
-                    <a href="https://www.holbertonschool.fr/rejoindre-lhippocamp" target="_blank" rel="noopener noreferrer" className="px-4 py-2 font-semibold rounded-md bg-violet-500 hover:bg-violet-600 shadow-lg shadow-violet-500/40 transition">
+                    <Button href="https://www.holbertonschool.fr/rejoindre-lhippocamp">
                         Enroll at Holberton School →
-                    </a>
-                    <a href="https://www.holbertonschool.fr/admission" target="_blank" rel="noopener noreferrer" className="px-4 py-2 font-semibold rounded-md border border-slate-800 bg-slate-950 hover:bg-slate-900 transition">
+                    </Button>
+                    <Button href="https://www.holbertonschool.fr/admission" variant="secondary">
                         Need more information?
-                    </a>
+                    </Button>
                 </div>
                 <ul className="flex flex-wrap justify-center items-center gap-8 text-sm text-slate-500">
                     <li className="flex items-center gap-2">

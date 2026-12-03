@@ -1,4 +1,12 @@
-import { BrainCircuit } from "lucide-react";
+import Brand from "../ui/Brand.jsx";
+import SocialLink from "../ui/SocialLink.jsx";
+
+const socialLinks = [
+    { href: "https://www.instagram.com/holbertonfrance/", label: "Instagram", iconClassName: "bi bi-instagram" },
+    { href: "https://www.tiktok.com/@holbertonfrance", label: "TikTok", iconClassName: "bi bi-tiktok" },
+    { href: "https://x.com/HolbertonFRA", label: "X", iconClassName: "bi bi-twitter-x" },
+    { href: "https://www.youtube.com/@HolbertonFrance", label: "YouTube", iconClassName: "bi bi-youtube" }
+];
 
 export default function Footer() {
     const currentYear = new Date().getFullYear();
@@ -7,36 +15,16 @@ export default function Footer() {
         <footer className="px-6 bg-black">
             <div className="max-w-6xl mx-auto pt-24 pb-12 grid md:grid-cols-5 gap-8">
                 <div className="md:col-span-2 flex flex-col items-start gap-4">
-                    <a href="#top" className="flex items-center gap-2 font-bold">
-                        <span className="size-7 flex items-center justify-center rounded-lg bg-violet-500 shadow-lg shadow-violet-500/40">
-                            <BrainCircuit className="size-4 text-white" />
-                        </span>
-                        <span>Agentic AI</span>
-                    </a>
+                    <Brand />
                     <p className="text-xs text-slate-500">
                         Explore the future of development with Agentic AI.
                     </p>
                     <ul className="flex items-center gap-2">
-                        <li>
-                            <a href="https://www.instagram.com/holbertonfrance/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="size-8 flex items-center justify-center rounded-md border border-slate-800 bg-slate-950 hover:bg-violet-500 shadow-xl shadow-slate-950/40 hover:shadow-violet-500/40 transition">
-                                <i className="bi bi-instagram" />
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://www.tiktok.com/@holbertonfrance" target="_blank" rel="noopener noreferrer" aria-label="TikTok" className="size-8 flex items-center justify-center rounded-md border border-slate-800 bg-slate-950 hover:bg-violet-500 shadow-xl shadow-slate-950/40 hover:shadow-violet-500/40 transition">
-                                <i className="bi bi-tiktok" />
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://x.com/HolbertonFRA" target="_blank" rel="noopener noreferrer" aria-label="X" className="size-8 flex items-center justify-center rounded-md border border-slate-800 bg-slate-950 hover:bg-violet-500 shadow-xl shadow-slate-950/40 hover:shadow-violet-500/40 transition">
-                                <i className="bi bi-twitter-x" />
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://www.youtube.com/@HolbertonFrance" target="_blank" rel="noopener noreferrer" aria-label="YouTube" className="size-8 flex items-center justify-center rounded-md border border-slate-800 bg-slate-950 hover:bg-violet-500 shadow-xl shadow-slate-950/40 hover:shadow-violet-500/40 transition">
-                                <i className="bi bi-youtube" />
-                            </a>
-                        </li>
+                        {socialLinks.map((socialLink) => (
+                            <li key={socialLink.label}>
+                                <SocialLink href={socialLink.href} label={socialLink.label} iconClassName={socialLink.iconClassName} />
+                            </li>
+                        ))}
                     </ul>
                 </div>
                 <div>
