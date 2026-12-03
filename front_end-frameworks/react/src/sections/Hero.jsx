@@ -1,3 +1,5 @@
+import Badge from "../components/Badge.jsx";
+
 export default function Hero() {
     return (
         <section id="hero-section" className="relative pt-36 pb-24 flex flex-col items-center border-b border-slate-900 bg-slate-950 overflow-hidden">
@@ -6,11 +8,7 @@ export default function Hero() {
             <div className="absolute inset-x-0 bottom-0 h-48 pointer-events-none bg-linear-to-b from-transparent to-black" />
             <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(circle_at_50%_40%,transparent_0%,rgba(2,6,23,0.45)_75%)]" />
             <div className="relative max-w-6xl mx-auto px-6 flex flex-col items-center gap-8 text-center">
-                <p className="px-4 py-2 flex items-center gap-2 text-xs text-violet-300 rounded-full border border-violet-500/20 bg-violet-500/10">
-                    <span className="text-[8px]">✦</span>
-                    <span>The future of coding</span>
-                    <span className="text-[8px]">✦</span>
-                </p>
+                <Badge>The future of coding</Badge>
                 <h1 className="text-5xl md:text-7xl font-black tracking-tight leading-none">
                     Build smarter workflows
                     <span className="block text-violet-300">
