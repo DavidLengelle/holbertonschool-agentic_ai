@@ -1,0 +1,30 @@
+{
+  "name": "holberton-vue",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "lint": "eslint .",
+    "fix": "eslint . --fix",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && gh-pages -d dist -e front_end-frameworks/vue"
+  },
+  "dependencies": {
+    "bootstrap-icons": "^1.13.2",
+    "lucide-vue-next": "^1.0.0",
+    "vue": "^3.5.46"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-vue": "^6.0.11",
+    "eslint": "^10.16.0",
+    "eslint-plugin-vue": "^10.13.0",
+    "gh-pages": "^6.3.0",
+    "globals": "^17.15.0",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.0"
+  }
+}
