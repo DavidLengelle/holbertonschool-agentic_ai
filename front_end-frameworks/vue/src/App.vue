@@ -1,18 +1,21 @@
 <script setup>
-import { Bot } from "lucide-vue-next";
+import TheHeader from "./components/layout/TheHeader.vue";
+import TheFooter from "./components/layout/TheFooter.vue";
+import HeroSection from "./components/sections/HeroSection.vue";
+import AboutSection from "./components/sections/AboutSection.vue";
+import FeaturesSection from "./components/sections/FeaturesSection.vue";
+import InsightsSection from "./components/sections/InsightsSection.vue";
+import ContactSection from "./components/sections/ContactSection.vue";
 </script>
 
 <template>
-  <main class="flex min-h-screen flex-col items-center justify-center gap-4 px-6 text-center">
-    <Bot
-      class="size-12 text-indigo-400"
-      aria-hidden="true"
-    />
-    <h1 class="text-4xl font-bold tracking-tight sm:text-5xl">
-      Agentic AI
-    </h1>
-    <h2 class="text-lg text-slate-400">
-      Vue.js + Vite + Tailwind CSS setup is ready
-    </h2>
+  <TheHeader />
+  <main>
+    <HeroSection />
+    <AboutSection />
+    <FeaturesSection />
+    <InsightsSection />
+    <ContactSection />
   </main>
+  <TheFooter />
 </template>
